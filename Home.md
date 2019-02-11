@@ -1,0 +1,6 @@
+#  Welcome to the Kuytu wiki!
+---
+Bu python kütüphanesi Türkçe Wikipedia Dump dosyasını ayrıştırma, temizleme, analiz etme ve istenilirse word embedding üretmek için yazılmıştır.
+-
+
+Günümüzde internet üstünden kolayca ulaşılabilen görsel ve yazılı veriler pek çok farklı alanda araştırmaların geliştirilmesine olanak sağlamıştır. Fakat verilerin erişilebilir olması tek başına yeterli değildir. Gereksinimler doğrultusunda bu verilerin etkin şekilde kullanılabilmesi ve de anlamlandırılabilmesi büyük önem arz etmektedir. Türkçe doğal dil işleme çalışmalarında kullanımı gittikçe yaygınlaşan Vikipedi ansiklopedisindeki yazılı içeriğe erişim belirli aralıklarla paylaşılan XML metin yığınları üzerinden gerçekleştirilebilmektedir. Bu çalışmamızda Türkçe metin yığınlarını işleyebilmek için ihtiyaç duyulan bir XML ayrıştırıcısının geliştirilmesi ve uygulanabilirliğinin gösterilmesi amaçlanmıştır. Farklı seviyelerde bilgi çıkarımına olanak sağlayan açık kaynak ayrıştırıcının biyografi bilgi kutuları ve metinleri arasındaki örtüşmelerin değerlendirildiği bir analiz çalışmasındaki etkinliği aktarılmıştır.
